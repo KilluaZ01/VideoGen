@@ -1,0 +1,15 @@
+FastAPI
+uvicorn
+SQLAlchemy
+psycopg2-binary
+Pydantic
+Alembic
+httpx
+celery
+redis
+python-dotenv
+pytest
+pytest-asyncio
+mypy
+black
+flake8
