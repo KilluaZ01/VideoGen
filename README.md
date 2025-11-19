@@ -74,11 +74,3 @@ comfyui-backend-system
 
 - Send a POST request to `/api/v1/generations` with the prompt to generate an image.
 - Check job status by sending a GET request to `/api/v1/jobs/{job_id}`.
-
-## Contributing
-
-Contributions are welcome! Please open an issue or submit a pull request for any improvements or bug fixes.
-
-## License
-
-This project is licensed under the MIT License. See the LICENSE file for details.
